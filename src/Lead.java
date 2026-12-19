@@ -7,14 +7,6 @@ import java.time.Duration;
 import java.time.LocalDateTime;
 import java.util.*;
 
-// Workflow:
-
-//Read the CSV (Files.readAllLines).
-//Build a Lead object per row, skipping and logging bad rows.
-//Score each lead, one rule per parameter.
-//Rank by score and assign priority (Hot, Warm, Cold).
-//Export leads_ranked.csv plus a console summary.
-
 public class Lead {
     private final String name,email,phone,company,message,source,created_date;
     private int score;
