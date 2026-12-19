@@ -1,0 +1,17 @@
+name,email,phone,company,message,source,created_date
+jane DOE,Jane.Doe@Example.com,(920) 555-0142,Doe Landscaping,Looking for a quote on a scheduling system for our crew of 12 and need it ASAP before January,website_form,2026-12-17 08:05:00,100,High
+Priya Patel,priya.patel@patelfoods.com,920 555 0177,Patel Foods,Interested in a demo and pricing for all 4 of our plants as soon as possible,website_form,2026-12-17 07:40:00,100,High
+Anna Muller,anna.muller@mullerdental.com,920-555-0111,Muller Dental,Need a quote urgent because our current system fails on Fridays and we lose bookings,referral,2026-12-17 09:45:00,100,High
+SARAH LEE,sarah.lee@leeplumbing.com,920.555.0199,Lee Plumbing & Heating,Need a quote and pricing for 3 locations and we want to start this month,referral,2026-12-16 15:10:00,85,High
+Mark O'Brien,mark.obrien@obrienlogistics.com,(262) 555-0188,O'Brien Logistics,Looking to switch vendors ASAP and our current contract ends next week,referral,2026-12-14 15:25:00,85,High
+Mike Smith,mike.smith@smithroofing.com,(920) 555-0155,Smith Roofing,Following up on my call - need pricing for a full roof package this week,trade_show,2026-12-16 17:50:00,85,High
+Carlos Ruiz,carlos.ruiz.gmail.com,9205550133,Ruiz Construction,Can you send a quote?,trade_show,2026-12-12 11:05:00,75,High
+Jane Doe,jane.doe@example.com,920-555-0142,Doe Landscaping,,facebook_ad,2026-12-17 09:30:00,65,Medium
+Ethan Clark,ethan.clark@clarkfitness.com,414-555-0134,Clark Fitness,Not sure yet just researching options,,2026-12-17 07:55:00,65,Medium
+Luis Garcia,,920-555-0140,Garcia Tacos,Quote for online ordering,website_form,2026-12-13 12:30:00,60,Medium
+Olivia Brooks,olivia.brooks@brooksbakery.com,12,Brooks Bakery,Call me next week about pricing,trade_show,2026-12-05 16:20:00,55,Medium
+Tom Nguyen,tom@nguyenautomotive.com,(414) 555-0120,Nguyen Automotive,Just browsing,website_form,2026-11-20 16:45:00,50,Medium
+bob jones,BOB.JONES@JONESHVAC.COM,920-555-0123,Jones HVAC,,facebook_ad,2026-12-08 14:00:00,50,Medium
+Dana White,dana.white@whiteconsulting.com,920-555-0166,,Newsletter signup,website_form,2026-12-01 10:15:00,40,Low
+Emily Chen,emily.chen@chenstudio.com,,Chen Design Studio,,facebook_ad,2026-10-30 13:40:00,30,Low
+Mike Smith,mike.smith@@example,555,,Call me next week.,trade_show,2026-12-05 11:00:00,20,Low
